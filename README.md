@@ -52,14 +52,3 @@ mvn spring-boot:run
 
 ### 5. Probar la API
 Usa Postman o cURL para probar los endpoints disponibles (registro, login y operaciones CRUD de usuarios).
-
----
-
-## Estructura del proyecto
-src/main/java/com/tuusuario/proyecto
-│── config/
-│── controller/
-│── dto/
-│── model/
-│── repository/
-│── service/
